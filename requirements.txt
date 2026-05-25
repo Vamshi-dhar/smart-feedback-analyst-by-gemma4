@@ -1,0 +1,15 @@
+# Smart Feedback Analyst - Python Dependencies
+# Note: This project primarily uses Node.js, but these Python packages
+# are useful for development, testing, and scripting purposes.
+
+# HTTP requests (for testing API endpoints)
+requests>=2.31.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# JSON handling utilities
+jsonschema>=4.20.0
+
+# Development utilities
+httpx>=0.25.0
